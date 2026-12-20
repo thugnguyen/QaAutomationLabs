@@ -1,0 +1,21 @@
+{
+  "name": "qaautomationlabs",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thugnguyen/QaAutomationLabs.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/thugnguyen/QaAutomationLabs/issues"
+  },
+  "homepage": "https://github.com/thugnguyen/QaAutomationLabs#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12"
+  }
+}
